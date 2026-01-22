@@ -1,0 +1,7 @@
+devito 4.8.11
+matplotlib 3.9.2
+numpy 2.0.2
+scipy 1.14.1
+sympy 1.13.1
+pytest 8.3.2
+torch==2.7.1
